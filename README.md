@@ -127,4 +127,4 @@ Les suggestions, corrections et nouvelles sources de listes sont les bienvenues,
 
 ## 📜 Licence
 
-À définir (par exemple [MIT](https://choosealicense.com/licenses/mit/) pour une réutilisation libre).
+Ce projet est distribué sous licence [MIT](LICENSE) : tu peux l'utiliser, le copier, le modifier et le redistribuer librement, y compris dans un cadre commercial, à condition de conserver la mention de copyright. Il est fourni sans aucune garantie.
