@@ -4,3 +4,4 @@ https://raw.githubusercontent.com/psydrmic/BLACKLIST-NGINX/main/ips-nginx.csv
 https://raw.githubusercontent.com/psydrmic/BLACKLIST-MIDDLEWARE/refs/heads/main/banned-ips.txt
 https://raw.githubusercontent.com/psydrmic/BLACKLIST-SSH/refs/heads/main/blacklist.txt
 https://raw.githubusercontent.com/psydrmic/BLACKLIST-SSH-2/refs/heads/main/blacklist.txt
+https://raw.githubusercontent.com/psydrmic/Blacklist-IP-Joomla/refs/heads/main/blacklist.txt
