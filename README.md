@@ -27,6 +27,7 @@ La compilation fusionne 5 listes, chacune alimentée automatiquement par un serv
 | [BLACKLIST-MIDDLEWARE](https://github.com/psydrmic/BLACKLIST-MIDDLEWARE) | IP bannies par un service intermédiaire |
 | [BLACKLIST-SSH](https://github.com/psydrmic/BLACKLIST-SSH) | Tentatives d'intrusion SSH |
 | [BLACKLIST-SSH-2](https://github.com/psydrmic/BLACKLIST-SSH-2) | Tentatives d'intrusion SSH (second serveur) |
+| [Blacklist-IP-Joomla](https://github.com/psydrmic/Blacklist-IP-Joomla) | IP bannies par l'extension Joomla |
 
 ## ⚙️ Fonctionnement
 
